@@ -1,0 +1,84 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Habix Home Suite — Smart home senza pensieri</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#070b14;color:#e8eef7;line-height:1.55;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;background:linear-gradient(rgba(0,145,201,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(0,145,201,.055) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+a{text-decoration:none;color:inherit}.wrap{max-width:1200px;margin:auto;padding:0 28px;position:relative}
+header{position:sticky;top:0;background:rgba(7,11,20,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(0,145,201,.25);z-index:5}
+.nav{display:flex;align-items:center;gap:14px;height:72px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px}.brand img{width:44px;height:44px;border-radius:12px;box-shadow:0 0 22px rgba(0,145,201,.45)}.brand small{display:block;font-size:11px;font-weight:700;color:#7dd3fc;letter-spacing:.14em;text-transform:uppercase}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:600;color:#a8b3c2}nav a:hover{color:#fff}
+.cta,.btn.primary{background:linear-gradient(90deg,#0091c9,#673ab7);color:#fff;padding:12px 20px;border-radius:999px;font-weight:800;box-shadow:0 0 26px rgba(103,58,183,.5)}
+.hero{padding:78px 0 66px;background:radial-gradient(760px 420px at 86% 8%,rgba(103,58,183,.38),transparent),radial-gradient(680px 380px at 4% 0,rgba(0,145,201,.32),transparent)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;gap:9px;align-items:center;background:rgba(0,145,201,.1);border:1px solid rgba(0,145,201,.45);border-radius:999px;padding:7px 14px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#7dd3fc}
+.dot{width:9px;height:9px;border-radius:50%;background:#f5b301;box-shadow:0 0 12px #f5b301}
+h1{font-size:60px;line-height:1.03;letter-spacing:-.035em;margin:22px 0 18px}h1 em{font-style:normal;background:linear-gradient(90deg,#38bdf8,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:20px;color:#a8b3c2;max-width:570px}.actions{display:flex;gap:14px;margin:30px 0 22px;flex-wrap:wrap}.btn{padding:15px 24px;border-radius:999px;font-weight:800}.secondary{background:rgba(255,255,255,.04);border:1px solid rgba(125,211,252,.4);color:#e8eef7}
+.trust{display:flex;gap:22px;flex-wrap:wrap;color:#a8b3c2;font-weight:650;font-size:14px}.trust b{color:#38bdf8}
+.phone{background:#0b1220;border:1px solid rgba(56,189,248,.45);border-radius:34px;padding:14px;box-shadow:0 0 0 1px rgba(103,58,183,.25),0 34px 80px rgba(0,0,0,.6),0 0 60px rgba(0,145,201,.25);transform:rotate(1.2deg)}.phone img{width:100%;display:block;border-radius:24px}
+section{padding:74px 0}.kicker{color:#38bdf8;font-family:ui-monospace,Menlo,monospace;font-weight:800;text-transform:uppercase;letter-spacing:.18em;font-size:12px}h2{font-size:41px;letter-spacing:-.025em;line-height:1.12;margin:10px 0 14px}.sub{color:#a8b3c2;font-size:18px;max-width:720px}
+.cards,.mods{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+.card,.mod{background:linear-gradient(160deg,rgba(255,255,255,.055),rgba(255,255,255,.02));border:1px solid rgba(125,211,252,.22);border-radius:22px;padding:26px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.card:hover,.mod:hover{border-color:rgba(56,189,248,.65);box-shadow:0 0 30px rgba(0,145,201,.18)}
+.icon,.micon{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;font-size:26px;background:linear-gradient(135deg,rgba(0,145,201,.3),rgba(103,58,183,.3));border:1px solid rgba(125,211,252,.35);margin-bottom:16px}
+.card h3,.mod h3{font-size:20px;margin-bottom:8px}.card p,.card li,.mod p{color:#a8b3c2;font-size:15px}.card ul{padding-left:19px;margin-top:12px}
+.mod{display:block;transition:.2s}.mod:hover{transform:translateY(-3px)}.more{display:inline-block;margin-top:16px;color:#38bdf8;font-weight:800}.modtop{display:flex;justify-content:space-between;align-items:flex-start}.tag{font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#f5b301;border:1px solid rgba(245,179,1,.45);border-radius:999px;padding:4px 10px;background:rgba(245,179,1,.07)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}.shot{border-radius:24px;overflow:hidden;border:1px solid rgba(56,189,248,.4);box-shadow:0 0 50px rgba(0,145,201,.2)}.shot img{width:100%;display:block}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:36px}.step{background:rgba(255,255,255,.04);border-radius:22px;padding:24px;border:1px solid rgba(125,211,252,.2)}.num{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:850;background:linear-gradient(135deg,#0091c9,#673ab7);box-shadow:0 0 18px rgba(103,58,183,.6);margin-bottom:16px}.step p{color:#a8b3c2}
+.final{padding:0 0 76px}.finalbox{background:linear-gradient(120deg,rgba(0,145,201,.9),rgba(103,58,183,.95));color:#fff;border-radius:32px;padding:52px;display:flex;justify-content:space-between;gap:30px;align-items:center;box-shadow:0 0 60px rgba(103,58,183,.4)}.finalbox h2{margin:0 0 10px}.finalbox p{color:#e0e7ff;font-size:18px}.white{background:#fff;color:#17202b;white-space:nowrap}
+footer{padding:30px 0 42px;color:#8b98ab;border-top:1px solid rgba(125,211,252,.18)}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){.wrap{padding:0 20px}nav{display:none}.nav{height:64px}.brand{font-size:17px;white-space:nowrap}.brand small{display:none}.brand img{width:40px;height:40px}.nav .cta{margin-left:auto;padding:10px 13px;font-size:13px;white-space:nowrap}
+.hero{padding:42px 0 48px}.hero-grid,.split{grid-template-columns:1fr;gap:34px}h1{font-size:42px}.lead{font-size:18px}.actions .btn{flex:1;text-align:center}
+section{padding:52px 0}h2{font-size:32px}.cards,.mods,.steps{grid-template-columns:1fr}.finalbox{padding:34px 26px;flex-direction:column;align-items:flex-start}.white{width:100%;text-align:center}}
+</style></head><body>
+<header><div class="wrap nav"><a class="brand" href="#"><img src="assets/icon.png" alt="Habix"><span>Habix Home Suite<small>Smart home system</small></span></a>
+<nav><a href="#servizio">Servizio</a><a href="#funzioni">Funzionalità</a><a href="#come">Come funziona</a></nav><a class="cta" href="#contatti">Richiedi una valutazione</a></div></header>
+<main>
+<div class="hero"><div class="wrap hero-grid"><div>
+<span class="eyebrow"><span class="dot"></span> Installazione e configurazione chiavi in mano</span>
+<h1>La tua casa smart, <em>senza pensieri.</em></h1>
+<p class="lead">Installiamo l’hardware necessario e configuriamo la tua smart home su misura: luci, clima, sicurezza, energia e automazioni, tutto in un’unica interfaccia semplice.</p>
+<div class="actions"><a class="btn primary" href="#contatti">Richiedi una valutazione</a><a class="btn secondary" href="#funzioni">Scopri le funzionalità</a></div>
+<div class="trust"><span><b>✓</b> Hardware scelto per casa tua</span><span><b>✓</b> Configurazione completa</span><span><b>✓</b> Formazione all’uso</span></div>
+</div><div class="phone"><img src="assets/home.png" alt="Interfaccia Habix Home Suite"></div></div></div>
+
+<section id="servizio"><div class="wrap"><div class="kicker">// Il servizio</div><h2>Non devi diventare un tecnico.<br>Ci pensiamo noi.</h2>
+<p class="sub">Dalla scelta dei dispositivi alla consegna finale: un unico referente, niente acquisti sbagliati e niente dieci app diverse.</p>
+<div class="cards">
+<article class="card"><div class="icon">🛠️</div><h3>Installazione hardware</h3><p>Valutiamo casa e impianto esistente e installiamo solo ciò che serve davvero.</p><ul><li>Luci, prese e relè smart</li><li>Sensori e termostati</li><li>Telecamere, allarme e citofono</li></ul></article>
+<article class="card"><div class="icon">⚙️</div><h3>Configurazione su misura</h3><p>Impostiamo stanze, scene e automazioni sulle abitudini della tua famiglia.</p><ul><li>Interfaccia semplice per tutti</li><li>Notifiche utili, senza spam</li><li>Accessi separati per persona</li></ul></article>
+<article class="card"><div class="icon">🤝</div><h3>Consegna e assistenza</h3><p>Ti mostriamo come usarla e restiamo il punto di riferimento dopo l’installazione.</p><ul><li>Prova insieme sul telefono</li><li>Aggiornamenti controllati</li><li>Supporto quando serve</li></ul></article>
+</div></div></section>
+
+<section id="funzioni"><div class="wrap"><div class="kicker">// Funzionalità già disponibili</div><h2>Un sistema, tanti moduli.<br>Attivi solo quelli che ti servono.</h2>
+<p class="sub">Queste sono le funzionalità Habix già sviluppate e in uso: le configuriamo in base ai dispositivi di casa tua e alle abitudini della famiglia. Alcune richiedono hardware compatibile, che valutiamo insieme nel sopralluogo. <b style="color:#7dd3fc">Tocca una funzionalità per vedere descrizione e screenshot.</b></p>
+<div class="mods"><a class="mod" href="funzionalita/habix-home-suite.html"><div class="modtop"><span class="micon">⌂</span><span class="tag">Pannello unico</span></div><h3>Habix Home Suite</h3><p>Rileva le integrazioni installate e raggruppa le loro pagine di configurazione: vedi subito cosa è a posto e cosa è da configurare, senza cercare nei menu tecnici.</p><span class="more">Scopri di più →</span></a>
+<a class="mod" href="funzionalita/plance.html"><div class="modtop"><span class="micon">▦</span><span class="tag">Habix Cards</span></div><h3>Plance su misura</h3><p>Home con stanze, scene e persone; pulsanti grandi e stati chiari. Telecamere a schermo intero da telefono, modale ingrandita da PC, conferma visiva quando apri il cancelletto.</p><span class="more">Scopri di più →</span></a>
+<a class="mod" href="funzionalita/promemoria.html"><div class="modtop"><span class="micon">🔔</span><span class="tag">Reminder Hub</span></div><h3>Promemoria intelligenti</h3><p>Promemoria privati o per tutti, con Fatto, Rimanda, Salta e Pausa. Più orari sullo stesso promemoria: se confermi il primo, gli altri di oggi si saltano. Plancia Notifiche personale con badge.</p><span class="more">Scopri di più →</span></a>
+<a class="mod" href="funzionalita/spesa.html"><div class="modtop"><span class="micon">🛒</span><span class="tag">Smart Basket</span></div><h3>Lista della spesa</h3><p>Lista unica condivisa con stato «Spesa in corso»: Da prendere, Nel carrello, Già presi. Catalogo, prodotti ricorrenti, codice a barre e carte fedeltà protette.</p><span class="more">Scopri di più →</span></a>
+<a class="mod" href="funzionalita/rifiuti.html"><div class="modtop"><span class="micon">♻️</span><span class="tag">Waste Collection</span></div><h3>Raccolta rifiuti</h3><p>Calendario ufficiale del tuo comune: la sera prima sai cosa portare fuori, confermi con un tocco, opzione pannolini configurabile e orari ecocentro quando servono.</p><span class="more">Scopri di più →</span></a>
+<a class="mod" href="funzionalita/energia.html"><div class="modtop"><span class="micon">⚡</span><span class="tag">Indici Energia</span></div><h3>Energia e tariffe</h3><p>Indici PUN e PSV, confronto tra tariffa fissa e indicizzata sul costo annuo totale — quota fissa e penali incluse — e proposte di mercato ordinate per convenienza reale.</p><span class="more">Scopri di più →</span></a>
+<a class="mod" href="funzionalita/elettrodomestici.html"><div class="modtop"><span class="micon">◉</span><span class="tag">Appliance Monitor</span></div><h3>Elettrodomestici</h3><p>Cicli, fine stimata e costo di lavatrice, asciugatrice e lavastoviglie. Gestione carichi «pausa, non arresto»: evita il distacco del contatore senza rovinare il ciclo.</p><span class="more">Scopri di più →</span></a>
+<a class="mod" href="funzionalita/allarme.html"><div class="modtop"><span class="micon">🛡️</span><span class="tag">Fracarro Defender</span></div><h3>Allarme e sicurezza</h3><p>Stato allarme, partizioni e zone in plancia, permessi diversi per persona e codice richiesto per armare/disarmare. Notifiche critiche immediate in caso di scatto o guasto.</p><span class="more">Scopri di più →</span></a>
+<a class="mod" href="funzionalita/riscaldamento.html"><div class="modtop"><span class="micon">♨️</span><span class="tag">Caleffi CODE</span></div><h3>Riscaldamento a zone</h3><p>Temperature e valvole stanza per stanza, avvisi su batterie scariche, segnale debole e finestra aperta. La programmazione settimanale resta nell'app del produttore.</p><span class="more">Scopri di più →</span></a>
+<a class="mod" href="funzionalita/irrigazione.html"><div class="modtop"><span class="micon">💧</span><span class="tag">Water & Garden</span></div><h3>Irrigazione e acqua</h3><p>Zone e programmi di irrigazione con salto automatico in caso di pioggia, più monitoraggio acqua di casa: sale addolcitore, consumi e anomalie.</p><span class="more">Scopri di più →</span></a>
+<a class="mod" href="funzionalita/salute-sistema.html"><div class="modtop"><span class="micon">♥</span><span class="tag">Home Doctor</span></div><h3>Salute del sistema</h3><p>Controllo continuo di backup, problemi, dispositivi offline e risorse: se qualcosa non va, lo sai prima che diventi un guasto. Sezione riservata agli amministratori.</p><span class="more">Scopri di più →</span></a></div>
+</div></section>
+
+<section><div class="wrap split"><div><div class="kicker">// Un’unica interfaccia</div><h2>Tutto sotto controllo,<br>senza complicazioni.</h2>
+<p class="sub">Habix Home Suite raggruppa dispositivi e funzioni in pagine chiare, pensate per essere usate da tutta la famiglia — anche da chi non ama la tecnologia.</p>
+<div class="trust" style="margin-top:24px"><span><b>✓</b> Controllo locale dove possibile</span><span><b>✓</b> Dati in casa tua</span><span><b>✓</b> Nessuna app per ogni dispositivo</span></div></div>
+<div class="shot"><img src="assets/pannello.png" alt="Pannello Habix Home Suite"></div></div></section>
+
+<section id="come" style="padding-top:10px"><div class="wrap"><div class="kicker">// Come funziona</div><h2>Dal sopralluogo alla consegna, in quattro passi.</h2>
+<div class="steps">
+<div class="step"><div class="num">1</div><h3>Sopralluogo</h3><p>Ascoltiamo le tue esigenze e verifichiamo casa, impianto e dispositivi già presenti.</p></div>
+<div class="step"><div class="num">2</div><h3>Proposta chiara</h3><p>Hardware necessario, funzioni incluse e costi: tutto scritto prima di iniziare.</p></div>
+<div class="step"><div class="num">3</div><h3>Installazione</h3><p>Montiamo e configuriamo tutto, con automazioni pensate sulle tue abitudini.</p></div>
+<div class="step"><div class="num">4</div><h3>Consegna</h3><p>Proviamo insieme ogni funzione sul tuo telefono. Da lì, la casa lavora per te.</p></div>
+</div></div></section>
+
+<div class="final" id="contatti"><div class="wrap"><div class="finalbox"><div><h2>Pronto a rendere la casa più facile?</h2><p>Raccontaci cosa vorresti automatizzare: ti proponiamo la soluzione più semplice per casa tua.</p></div><a class="btn white" href="#">Richiedi una valutazione</a></div></div></div>
+</main>
+<footer><div class="wrap foot"><span><b>Habix Home Suite</b> · Installazione hardware e configurazione smart home</span><span>Meno cose a cui pensare. Vita più facile.</span></div></footer>
+</body></html>
